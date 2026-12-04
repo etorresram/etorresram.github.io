@@ -16,7 +16,9 @@ h2 { margin: 3rem 0 1.25rem; font-size: 1.6rem; padding-bottom: .4rem; border-bo
 h3 { font-size: 1.2rem; margin: 1.65rem 0 .5rem; }
 header p { margin: 0 0 .85rem; }
 .subtitle { font-size: 1.13rem; color: #484848; }
-p,figcaption,dl { max-width: 83ch; }
+@media print, screen and (max-width: 800px), screen and (pointer: coarse) and (orientation: landscape) and (max-width: 1000px) {
+  p,figcaption,dl { max-width: 83ch; }
+}
 a,summary { color: #305e84; }
 a:focus-visible,summary:focus-visible,.scroll:focus-visible,.table-scroll:focus-visible { outline: 2px solid #305e84; outline-offset: 3px; }
 summary { cursor: pointer; width: fit-content; }
